@@ -41,6 +41,7 @@ public class TestClass1 {
     public void quitBrowser() {
         driver.quit();
         System.out.println("Quitting browser...");
+        System.out.println("test completed");
 
     }
 }
